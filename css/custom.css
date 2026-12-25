@@ -73,3 +73,26 @@
 #subtitle .typed-cursor {
   display: none;
 }
+
+@media (min-width: 2000px) {
+  #page-header.full_page {
+    height: 340px !important;
+  }
+  #recent-posts .recent-post-item {
+    height: 205px;
+    margin-bottom: 14px;
+  }
+  #recent-posts .recent-post-item .post_cover {
+    height: 205px !important;
+  }
+  #recent-posts .recent-post-item .post_cover img.post-bg {
+    height: 205px !important;
+    object-fit: cover;
+  }
+  #recent-posts .recent-post-item .recent-post-info {
+    padding: 0 36px;
+  }
+  #recent-posts .recent-post-item .recent-post-info .content {
+    line-height: 24px;
+  }
+}
