@@ -1,0 +1,75 @@
+:root {
+  --global-bg: #f5f2ea;
+  --btn-bg: #17555a;
+  --btn-hover-color: #c49a52;
+  --text-bg-hover: rgba(23, 85, 90, 0.72);
+  --hr-border: #b9d8d3;
+  --hr-before-color: #2e7d7b;
+  --blockquote-bg: rgba(23, 85, 90, 0.08);
+  --scrollbar-color: #17555a;
+  --default-bg-color: #17555a;
+  --pseudo-hover: #c49a52;
+  --tags-blue-color: #17555a;
+  --tags-blue-color-lighten: #e3efee;
+  --card-box-shadow: 0 3px 8px 4px rgba(18, 63, 61, 0.06);
+  --card-hover-box-shadow: 0 3px 8px 6px rgba(18, 63, 61, 0.1);
+}
+
+.sample-table {
+  margin: 1rem 0 1.6rem;
+  overflow-x: auto;
+}
+.sample-table table {
+  width: 100%;
+  min-width: 100%;
+  display: table;
+  border-collapse: collapse;
+  font-size: 12px;
+  line-height: 1.45;
+}
+.sample-table th,
+.sample-table td {
+  padding: 2px 5px !important;
+  text-align: center;
+  white-space: nowrap;
+  border: 1px solid #d9d3c7 !important;
+  color: #22322f;
+  font-size: 12px;
+}
+.sample-table th {
+  background: #e7f0ee !important;
+  color: #123f3d !important;
+  font-weight: 600;
+}
+.sample-table tbody tr:nth-child(even) td {
+  background: #faf7f0;
+}
+
+#footer {
+  background: #17555a;
+}
+#footer::before {
+  background: none;
+}
+.post-content a,
+.post-copyright a,
+.post-copyright span a {
+  color: #1d6468;
+}
+.post-content a:hover,
+.post-copyright a:hover {
+  color: #b3853f;
+}
+.post-copyright {
+  border-color: #cfe3e0;
+}
+.post-copyright i {
+  color: #17555a;
+}
+#page-header.post-bg:before {
+  background-color: rgba(10, 40, 42, 0.12);
+}
+
+#subtitle .typed-cursor {
+  display: none;
+}
