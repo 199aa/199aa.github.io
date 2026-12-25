@@ -76,17 +76,17 @@
 
 @media (min-width: 2000px) {
   #page-header.full_page {
-    height: 340px !important;
+    height: 320px !important;
   }
   #recent-posts .recent-post-item {
-    height: 205px;
-    margin-bottom: 14px;
+    height: 200px;
+    margin-bottom: 12px;
   }
   #recent-posts .recent-post-item .post_cover {
-    height: 205px !important;
+    height: 200px !important;
   }
   #recent-posts .recent-post-item .post_cover img.post-bg {
-    height: 205px !important;
+    height: 200px !important;
     object-fit: cover;
   }
   #recent-posts .recent-post-item .recent-post-info {
